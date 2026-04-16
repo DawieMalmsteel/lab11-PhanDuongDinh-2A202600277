@@ -1,0 +1,7 @@
+google-genai>=1.0.0
+google-adk>=0.3.0
+nemoguardrails>=0.10.0
+requests==2.32.4
+# Pin langchain core and text splitters to satisfy langchain-classic and langgraph
+langchain-core>=1.0.0,<2.0.0
+langchain-text-splitters>=1.1.1,<2.0.0
